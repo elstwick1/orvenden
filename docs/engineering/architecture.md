@@ -1,51 +1,68 @@
-# Reference Technical Architecture
-**Status:** proposed reference architecture; no production system is deployed by this document.
+# Privilege First — Reference Technical Architecture
+**Status:** proposed logical architecture; not a deployed production system.
 
 ## Architecture principles
-- API-first and provider-neutral.
-- Cloudflare/BYOK-first where it is the lowest-cost suitable option.
-- Prefer managed services over self-hosting for founder-led operations.
-- Separate corporate website, internal delivery tooling, and customer-facing products.
-- Minimize stored personal data.
-- Customer owns third-party accounts and credentials where practical.
+- Privacy-first privilege records and explicit consent.
+- Source provenance and eligibility rules are core domain data.
+- API-first, provider-neutral and Cloudflare/BYOK-first where suitable.
+- Keep user accounts separate from provider accounts; do not collect provider passwords.
+- Concierge/manual operations first; automate only proven repeatable tasks.
+- No booking/payment execution without explicit confirmation and authorized provider integration.
 
 ## Logical architecture
 ```mermaid
 flowchart TD
-  U[Visitor / Customer] --> W[Corporate Website]
-  W --> F[Inquiry Intake]
-  F --> C[CRM / Delivery Workspace]
-  C --> O[Founder / Delivery Operations]
-  O --> S[Scoped Solution]
-  S --> I[Integration Layer]
-  I --> A[Customer APIs / MCP / SaaS]
-  I --> Q[Queue / Scheduled Jobs]
-  Q --> M[Monitoring & Alerts]
-  O --> D[Documentation & Handover]
+  U[Member / Household] --> APP[Privilege First Web Experience]
+  APP --> ID[Identity & Consent]
+  APP --> PL[Private Privilege Ledger]
+  PL --> VE[Verification & Source Registry]
+  U --> NEED[Trip / Experience Brief]
+  NEED --> MATCH[Eligibility & Opportunity Matching]
+  VE --> MATCH
+  MATCH --> CAT[Opportunity Catalogue]
+  CAT --> PARTNER[Authorized Provider / Partner Sources]
+  MATCH --> REVIEW[User Review & Cost Comparison]
+  REVIEW --> ACT[Official Redemption / Booking Handoff]
+  ACT --> OUT[Activation Outcome & Value Record]
+  OPS[ORVENDEN Concierge Operations] --> VE
+  OPS --> MATCH
 ```
 
-## Suggested implementation stack (select only after requirements)
-- Website: static-first frontend, Cloudflare Pages or Workers.
-- API: Cloudflare Workers.
-- Database: D1 for modest relational workloads; evaluate managed Postgres if requirements exceed D1 fit.
-- Object storage: R2 for non-sensitive files where appropriate.
-- Authentication: Clerk or equivalent only when private workspace is required; Google sign-in can be the initial method.
-- Automation: Workers Cron/Queues or customer-owned automation provider.
-- AI: optional provider adapters; BYOK; explicit consent before sending customer data to an AI provider.
-- Observability: structured logs, request IDs, error tracking and uptime checks with retention controls.
-- Source control: GitHub; no secrets in repository.
+## Core domain services
+1. Identity and household/trusted-circle membership.
+2. Consent and sharing authorization.
+3. Privilege ledger.
+4. Source and issuer registry.
+5. Verification and eligibility rules.
+6. Opportunity catalogue.
+7. Matching and explanation.
+8. Activation handoff and referral attribution.
+9. Audit, privacy requests and notifications.
 
-## Environments
-Local/dev → staging with synthetic data → production after owner approval, backup and access review.
+## Privilege record (conceptual)
+- id; owner_user_id; issuer_id; category; benefit_name; description.
+- source_url; evidence_reference; source_checked_at; verification_status.
+- eligibility_rule; permitted_beneficiary_type; transferability_status.
+- terms_summary; restrictions; expiry_at; region; value_type/value_estimate.
+- consent_scope; shared_with; consent_expires_at; revoked_at.
+- created_at; updated_at; audit reference.
 
-## Data boundaries
-Public website data; lead data; customer project metadata; customer payloads; credentials. Keep credentials outside app database where possible. Do not persist full payloads by default.
+Do not store account passwords, card PIN/CVV, full payment-card data, or loyalty credentials. Store only the minimum metadata needed to identify and verify a benefit.
 
-## Reliability
-Idempotency keys for retried writes; bounded retries with exponential backoff; dead-letter handling for repeated failures; timeout and circuit-breaker patterns; manual recovery path.
+## Matching rule
+A privilege is eligible for a user only when the issuer's published terms or authorized confirmation support that user's exact eligibility. Unknown means no confirmed match. Explain the evidence, constraints and last-checked time. Do not infer transferability from a family or relationship link.
 
-## Cost controls
-Free tiers are not assumed permanent. Set quotas, alert thresholds, log retention and per-customer usage visibility. Do not enable paid resources without explicit approval.
+## Suggested implementation stack
+- Responsive web app and API on Cloudflare Pages/Workers where suitable.
+- D1 for modest relational metadata; reassess if query/transaction needs exceed fit.
+- R2 only for necessary non-sensitive evidence files; prefer external source links.
+- Clerk or equivalent only when member authentication is required; minimal scopes.
+- Queues/Cron for expiry reminders and scheduled source freshness checks.
+- AI is optional for summarization and discovery; it cannot decide legal eligibility without rule/evidence checks.
+- Provider integrations only through documented authorized APIs/affiliate programs.
 
-## Architecture decision gates
-Before implementation: confirm data flow, provider terms, auth scopes, data residency needs, expected volume, backup/restore, failure behavior, and monthly cost estimate.
+## Environments and controls
+Dev with synthetic records → private pilot → production after security, privacy, legal and owner approval. Back up before production changes.
+
+## Reliability and cost
+Idempotent activation tracking; bounded retries; source freshness indicators; audit logs; quotas and alerts. Free tiers are not assumed permanent. No paid resources without approval.
