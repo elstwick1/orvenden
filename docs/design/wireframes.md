@@ -1,122 +1,112 @@
-# Low-Fidelity Wireframes
-**Direction:** Quiet Precision — editorial, architectural, premium, restrained.  
-**Responsive:** mobile-first; desktop layouts expand content, not complexity.
+# Privilege First — Low-Fidelity Wireframes
+**Direction:** Quiet Hospitality Intelligence. Mobile-first, premium but welcoming.
 
-## 1. Homepage — desktop
+## 1. Home
 ```text
-┌──────────────────────────────────────────────────────────────────┐
-│ ORVENDEN                         Capabilities  Work  About  [Talk]│
-├──────────────────────────────────────────────────────────────────┤
-│                                                                  │
-│  SYSTEMS, MADE COHERENT.                                         │
-│  Technology should work as one.                                  │
-│  We connect platforms, engineer practical systems, and build     │
-│  digital products for businesses.                               │
-│  [Explore capabilities]  [Start a conversation]                  │
-│                                                                  │
-│                       [Abstract convergence visual]              │
-├──────────────────────────────────────────────────────────────────┤
-│  WHAT WE DO                                                      │
-│  [Integrations]       [Systems]        [Products]       [Labs]   │
-│  Connect tools        Improve work     Build assets     Explore  │
-├──────────────────────────────────────────────────────────────────┤
-│  THE APPROACH                                                    │
-│  Understand → Design → Integrate → Validate → Handover           │
-├──────────────────────────────────────────────────────────────────┤
-│  USE CASES / PROOF (only verified work)                          │
-├──────────────────────────────────────────────────────────────────┤
-│  Have a workflow that should work better? [Start a conversation] │
-├──────────────────────────────────────────────────────────────────┤
-│  ORVENDEN   Capabilities  Insights  Contact  Privacy  Terms       │
-└──────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────┐
+│ ORVENDEN / PRIVILEGE FIRST        How it works  Sign in     │
+├─────────────────────────────────────────────────────────────┤
+│ YOUR PRIVILEGES. BETTER POSSIBILITIES.                      │
+│ Discover what you have. Understand what you can use.        │
+│ Make more possible.                                         │
+│ [Explore how it works] [Plan a trip]                         │
+├─────────────────────────────────────────────────────────────┤
+│ FROM PRIVILEGE TO EXPERIENCE                                │
+│ Discover → Verify → Match → Activate                         │
+├─────────────────────────────────────────────────────────────┤
+│ START WITH TRAVEL & HOSPITALITY                              │
+│ Hotel / Airline / Lounge / Card / Loyalty / Partner offers  │
+├─────────────────────────────────────────────────────────────┤
+│ FAMILY FIRST, WITH PERMISSION                                │
+│ Coordinate benefits without assuming they are transferable. │
+├─────────────────────────────────────────────────────────────┤
+│ [Review my travel privileges]                               │
+└─────────────────────────────────────────────────────────────┘
 ```
 
-## 2. Homepage — mobile
+## 2. Member overview
 ```text
-┌─────────────────────────┐
-│ ORVENDEN           [≡]  │
-├─────────────────────────┤
-│ SYSTEMS, MADE COHERENT. │
-│ Technology should      │
-│ work as one.            │
-│                         │
-│ [Explore capabilities]  │
-│ [Start a conversation]  │
-│                         │
-│ [Convergence graphic]   │
-├─────────────────────────┤
-│ WHAT WE DO              │
-│ [Integrations →]        │
-│ [Systems →]             │
-│ [Products →]            │
-│ [Labs →]                │
-├─────────────────────────┤
-│ OUR APPROACH             │
-│ 01 Understand           │
-│ 02 Design               │
-│ 03 Integrate            │
-│ 04 Validate             │
-│ 05 Handover              │
-├─────────────────────────┤
-│ [Start a conversation]  │
-│ Footer                  │
-└─────────────────────────┘
+┌─────────────────────────────────────────────────────────────┐
+│ Good afternoon, [Name]                                      │
+│ Your privilege overview                                     │
+├─────────────────────────────────────────────────────────────┤
+│ 04 Records   02 Verified   01 Expiring soon                 │
+├─────────────────────────────────────────────────────────────┤
+│ MY PRIVILEGES                                                │
+│ [Hotel membership] SOURCE VERIFIED · expires [date]        │
+│ [Card travel benefit] NEEDS VERIFICATION                     │
+│ [Airline points] USER REPORTED · check eligibility           │
+├─────────────────────────────────────────────────────────────┤
+│ [Add a privilege] [Plan a trip]                              │
+└─────────────────────────────────────────────────────────────┘
 ```
 
-## 3. Capability detail page
+## 3. Add privilege
 ```text
-┌───────────────────────────────────────────────────────────┐
-│ ORVENDEN   Capabilities  Work  About                 [CTA]│
-├───────────────────────────────────────────────────────────┤
-│ INTEGRATIONS                                               │
-│ Make your existing tools work together.                   │
-│ [Discuss an integration]                                  │
-├───────────────────────────────────────────────────────────┤
-│ THE PROBLEM          WHAT WE DELIVER                      │
-│ Fragmented apps      Discovery, connector, tests, docs    │
-├───────────────────────────────────────────────────────────┤
-│ HOW IT WORKS: Discover / Design / Build / Validate         │
-├───────────────────────────────────────────────────────────┤
-│ FIT & NON-FIT | Dependencies | Security | FAQ              │
-├───────────────────────────────────────────────────────────┤
-│ [Start with a workflow audit]                              │
-└───────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────┐
+│ Add a benefit                                                │
+│ Benefit name / issuer                                        │
+│ Who owns it? [Me / Invited owner]                            │
+│ Category [Hotel / Airline / Card / Membership / Other]      │
+│ Source or terms URL                                          │
+│ Expiry / region                                              │
+│ Who may use it? [Unknown until checked]                      │
+│ [ ] I have permission to submit this information             │
+│ Note: Never enter passwords, PINs, CVVs or full card numbers.│
+│ [Save as unverified]                                         │
+└─────────────────────────────────────────────────────────────┘
 ```
 
-## 4. Contact / project intake
+## 4. Verification detail
 ```text
-┌───────────────────────────────────────────────────────────┐
-│ Tell us what should work better.                           │
-│ Name / Business / Email                                    │
-│ What process are you trying to improve?                    │
-│ Which tools are involved?                                  │
-│ How often does it happen?                                  │
-│ What is the impact today?                                  │
-│ Preferred outcome / timeline                               │
-│ [ ] I agree to the privacy notice                          │
-│ [Send inquiry]                                             │
-└───────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────┐
+│ [Benefit name]                                               │
+│ STATUS: SOURCE VERIFIED                                     │
+│ Issuer / source / checked date                               │
+│ Eligibility: [exact issuer rule summary]                    │
+│ Transferability: PERSONAL ONLY / NAMED BENEFICIARY / ...     │
+│ Restrictions / territory / expiry                           │
+│ Evidence [Open official terms]                               │
+│ [Request re-check] [Edit] [Remove]                           │
+└─────────────────────────────────────────────────────────────┘
 ```
 
-## 5. Internal delivery workspace — conceptual
+## 5. Trip planner and matching
 ```text
-┌───────────────────────────────────────────────────────────┐
-│ ORVENDEN DELIVERY             Project: [Client / Workflow] │
-├───────────────┬───────────────────────────────────────────┤
-│ Overview      │ Status: Discovery / Build / Validate      │
-│ Workflow map  │ Scope and acceptance criteria             │
-│ Integrations  │ Systems, auth, permissions, quotas        │
-│ Tasks         │ Owner / status / due date                  │
-│ Tests         │ Scenario / expected / actual / evidence    │
-│ Documents     │ Proposal / runbook / handover               │
-│ Support       │ Tickets / severity / resolution             │
-└───────────────┴───────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────┐
+│ Plan an experience                                           │
+│ Destination / dates / travelers / budget                     │
+│ Which invited members are traveling?                         │
+│ [Find eligible opportunities]                                │
+├─────────────────────────────────────────────────────────────┤
+│ MATCHED OPPORTUNITIES                                        │
+│ Hotel offer — eligible for [named member]                    │
+│ Why it matches / issuer source / checked date                │
+│ Total price / taxes / cancellation / restrictions            │
+│ Commission disclosure (if applicable)                       │
+│ [View official booking]                                      │
+├─────────────────────────────────────────────────────────────┤
+│ Not eligible / not verified records are not used as access.  │
+└─────────────────────────────────────────────────────────────┘
 ```
 
-## Interaction requirements
-- Every CTA has one clear destination.
-- Intake validates required fields and shows privacy purpose.
-- No credential or API key fields in public forms.
-- Keyboard navigation and visible focus.
-- Loading, empty, success, and error states defined before build.
-- Forms never imply a confirmed engagement until reviewed.
+## 6. Family & trusted circle
+```text
+┌─────────────────────────────────────────────────────────────┐
+│ Trusted circle                                               │
+│ Invite person [email/link]                                   │
+│ Shared with me / Shared by me                                │
+│ Benefit / permitted purpose / expiry / consent status       │
+│ [Revoke access]                                              │
+│ Reminder: a relationship does not grant benefit eligibility.│
+└─────────────────────────────────────────────────────────────┘
+```
+
+## UX requirements
+- Every recommendation explains eligibility and evidence.
+- Unknown eligibility never appears as confirmed.
+- Sharing requires explicit consent and can be revoked.
+- Commission and paid placements are disclosed.
+- No credential or full payment-card fields.
+- Display empty, loading, expired, revoked, disputed and error states.
+- Use synthetic records in prototypes; never use real customer benefits in public screenshots.
