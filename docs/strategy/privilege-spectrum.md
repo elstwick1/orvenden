@@ -1,5 +1,5 @@
 # ORVENDEN Privilege & Access Spectrum
-**Status:** proposed segmentation framework; not a ranking of people.
+**Status:** LOCKED — strategic segmentation framework; not a ranking of people.
 
 ## Purpose
 Help ORVENDEN understand a person's current access in a specific life domain and route them to relevant products or opportunities. This spectrum is contextual: a person can be Stage 5 in travel and Stage 0 in education, or move between stages over time.
