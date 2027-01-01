@@ -1,44 +1,45 @@
 # ORVENDEN
-**Systems, made coherent.**  
-Independent Technology & Integration Company
+**Privilege First.**  
+Privilege Intelligence & Opportunity Ecosystem
 
-ORVENDEN is an independent technology venture that connects platforms, engineers practical systems, and builds digital products. This repository is the canonical strategy, venture, brand, product, experience, architecture, governance, and execution documentation.
+ORVENDEN is building a trusted ecosystem that helps people discover, understand, organize and lawfully activate the benefits and access they already hold or are eligible to use.
 
-## Current venture thesis
-Start with high-value integration and workflow problems that can be solved with small, repeatable, API-first implementations. Convert repeated solutions into reusable connectors, systems, and proprietary digital products. Build recurring revenue only where ongoing value and support are real.
+**Core journey:** Privilege → Access → Opportunity → Experience → Expansion.
 
-## Portfolio
-- **Integrations** — ChatGPT Apps, MCP, APIs, connectors, interoperability.
-- **Systems** — workflow automation, business systems, internal tools.
-- **Products** — owned software and commercial digital products.
-- **Labs** — research, validation, prototypes and new product development.
+Family First is the starting trust principle—not a family-only limitation. The ecosystem begins with Travel & Hospitality and can expand to lifestyle, dining, events, wellness, mobility and other verticals as evidence and partnerships mature.
 
 ## Start here
-1. [Venture strategy](docs/venture/venture-strategy.md)
+1. [Privilege First venture strategy](docs/venture/venture-strategy.md)
 2. [Business requirements](docs/business/BRD.md)
-3. [Product requirements](docs/product/PRD.md)
+3. [Privilege First MVP PRD](docs/product/PRD.md)
 4. [Customer journey](docs/experience/customer-journey.md)
-5. [Wireframes](docs/design/wireframes.md)
-6. [Technical architecture](docs/engineering/architecture.md)
-7. [Roadmap](docs/operations/roadmap.md)
-8. [Decision register](docs/governance/decision-register.md)
+5. [Brandbook](docs/brand/brandbook.md)
+6. [Information architecture](docs/design/information-architecture.md)
+7. [Technical architecture](docs/engineering/architecture.md)
+8. [Roadmap](docs/operations/roadmap.md)
+9. [Decision register](docs/governance/decision-register.md)
+
+## Business model
+Privilege discovery and verification, opportunity matching, travel planning/concierge, authorized booking referrals, partner offers and—only after repeat value is proven—premium household membership. ORVENDEN does not sell or transfer personal benefits or credentials.
 
 ## Status discipline
 - **LOCKED**: approved strategic direction or explicit decision.
 - **PROPOSED**: recommendation awaiting owner approval.
-- **VALIDATING**: requires evidence from customers or market.
-- **BLOCKED**: cannot proceed without a dependency or permission.
+- **VALIDATING**: requires customer, issuer or partner evidence.
+- **BLOCKED**: cannot proceed without dependency or permission.
 - **NOT STARTED**: no implementation evidence yet.
 
-No customer, revenue, deployment, legal clearance, integration approval, security certification, or production readiness is claimed unless supported by evidence. This repository is a venture blueprint, not proof that the products are already built.
+No customer, revenue, partner agreement, booking inventory, legal clearance, deployment, security certification or production readiness is claimed without evidence. This repository is a venture blueprint, not proof that the platform is built.
 
 ## Operating constraints
-- Rp0-first; no paid service, domain purchase, registration, subscription, or credit spend without explicit approval.
-- Prefer API-first, BYOK, Cloudflare-compatible infrastructure and portable standards.
-- Provider-neutral architecture; no single AI provider is a foundational dependency.
-- Back up before production data changes.
-- No secrets, personal data, or real customer records in this repository.
-- Ship a small validated paid offer before expanding the platform.
+- Rp0-first; no paid service, domain purchase, registration, subscription or credit spend without explicit approval.
+- No benefit is treated as transferable because of family or personal relationship.
+- Use issuer-authorized channels; no credential sharing, scraping or terms circumvention.
+- No provider passwords, card PINs, CVVs or loyalty credentials in MVP.
+- Show source, checked date, eligibility, restrictions, expiry and verification status.
+- Disclose commissions, paid placement and service fees.
+- Minimize personal data; support consent, revocation, export and deletion.
+- Technology (APIs, automation, AI, MCP) is enabling infrastructure, not the venture's core identity.
 
 ## Repository map
 See [Documentation index](docs/README.md).
