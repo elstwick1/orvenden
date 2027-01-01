@@ -1,36 +1,31 @@
-# Monetization & Commercial Model
-**Status:** PROPOSED; prices must be tested with buyers.
+# Privilege First — Monetization Strategy
+**Status:** hypotheses; no revenue or partner agreements claimed.
 
-## Revenue ladder
-1. **Workflow audit** — fixed-scope assessment, process map, risk and opportunity report.
-2. **Integration sprint** — one defined workflow connecting named systems.
-3. **Operations system setup** — multi-step workflow, roles, notifications, dashboard and handover.
-4. **Care plan** — monitoring, small fixes, dependency checks, and monthly review within explicit limits.
-5. **Digital assets** — templates, connector packs, implementation kits and guides.
-6. **Owned software** — subscription/API pricing only after repeatable demand and cost-to-serve are known.
+## Principle
+Monetize useful work around discovery, verification, planning and authorized activation—not ownership or resale of a person's privilege. Trust and eligibility accuracy outrank short-term commission.
 
-## Pricing method
-Price from customer outcome, complexity, risk, delivery hours, provider costs, and support burden. Never quote a universal price before discovery.
+## Revenue paths (in order of validation)
+1. **Concierge planning fee:** optional fixed fee for researching and organizing a trip around a user's verified benefits. Quote before work; disclose what is and is not guaranteed.
+2. **Authorized booking/referral commission:** commission from hotels, travel providers or platforms when a booking is completed through approved links or partner arrangements. Disclose commercial relationships.
+3. **Partner-funded campaigns:** paid placements or offers, clearly labelled and separated from organic relevance/ranking.
+4. **Premium household membership:** benefit tracking, expiry reminders, shared household planning and opportunity matching. Only introduce after repeat engagement and willingness to pay are demonstrated.
+5. **B2B partner services:** campaign distribution, qualified referral workflows or partner tools. Use only consented and minimized data; never sell individual privilege inventories.
+6. **Digital planning products:** travel benefit guides, checklists and planning templates with accurate, dated terms.
 
-Quote structure:
-- One-time setup fee.
-- Third-party usage charges (paid by customer directly where practical).
-- Optional maintenance fee.
-- Explicit change-request rate.
-- Taxes and payment terms disclosed.
+## MVP monetization experiment
+Start with a no-cost or low-cost concierge pilot to validate user value, then test a clearly disclosed fixed planning fee. If a provider referral is used, disclose whether ORVENDEN may earn commission. Do not make the user pay merely to view their own benefit records.
 
-## Commercial guardrails
-- No lifetime support bundled into one-time work.
-- No unlimited revisions.
-- No reselling third-party APIs in breach of provider terms.
-- Customer owns its provider accounts and API keys unless contractually agreed otherwise.
-- Never promise savings or revenue uplift without a measured baseline.
-- Require written acceptance and scope approval before work begins.
+## Pricing rules
+- Quote a fixed fee for a defined deliverable and time window.
+- Separate planning fees from provider charges.
+- Show total trip cost, taxes, mandatory fees and cancellation conditions where available.
+- Never promise savings before comparing like-for-like prices.
+- Refund/cancellation terms must be stated before payment.
+- No subscription until repeated use and ongoing value are demonstrated.
 
 ## Unit economics
-Gross margin = (revenue − direct delivery costs − provider costs) / revenue.  
-Contribution = revenue − direct delivery costs − support and payment costs.  
-Track actual delivery hours and unplanned support for every project.
+Contribution per activation = collected service/referral revenue − payment costs − variable research/support time − provider/platform costs.  
+Track: cost per verified benefit, match-to-activation rate, booking conversion, realized user value, support time, refund rate and repeat usage.
 
-## First paid offer (recommended)
-**Integration Readiness & Workflow Sprint:** map one workflow, identify integration options, deliver a prioritized design and implementation estimate. If buyer approves, proceed to a separately scoped implementation. This creates a paid entry point without committing to an unbounded build.
+## Trust guardrails
+No undisclosed affiliate links, fake discounts, pay-to-win ranking, hidden fees, sale of privilege data, or incentives to violate issuer terms.
