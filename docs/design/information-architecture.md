@@ -1,43 +1,57 @@
-# Information Architecture
+# Privilege First — Information Architecture
 
-## Corporate website navigation
+## Customer-facing navigation
 - Home
-- Capabilities
-  - Integrations
-  - Systems
-  - Products
-  - Labs
-- Work / Use cases
-- Approach
+- How It Works
+- My Privileges
+- Explore Opportunities
+- Travel & Hospitality
+- Family & Trusted Circle
+- Partners
 - About
-- Insights
-- Contact
+- Help / Contact
 
-## Primary user intents
-1. Understand what ORVENDEN does.
-2. Determine whether ORVENDEN can solve a specific problem.
-3. See how delivery works and what it costs.
-4. Assess trust, security and support boundaries.
-5. Start a conversation.
+## Core user intents
+1. Understand Privilege First and its trust boundaries.
+2. Record a benefit or access they already hold.
+3. Check whether they or an invited person can use it.
+4. Plan a trip or experience around eligible benefits.
+5. Compare opportunities by total cost, terms and actual usefulness.
+6. Activate through an authorized provider.
+7. Manage sharing, consent, expiry and deletion.
 
 ## Sitemap
 /
- /capabilities
- /capabilities/integrations
- /capabilities/systems
- /products
- /labs
- /use-cases
- /approach
+ /how-it-works
+ /privileges
+ /privileges/add
+ /privileges/:id
+ /opportunities
+ /opportunities/:id
+ /travel
+ /travel/plan
+ /family-circle
+ /partners
  /about
- /insights
- /contact
+ /help
  /privacy
  /terms
 
-## Content rules
-- Lead with business outcomes, not tool lists.
-- Each capability page includes problem, fit, deliverables, process, exclusions, dependencies, CTA.
-- Publish case studies only with customer permission and verifiable metrics.
-- Mark roadmap concepts as planned, not available.
-- Avoid fake testimonials, partner badges, and client logos.
+## Member workspace (post-authentication)
+- Overview
+- Privilege Ledger
+- Verification Requests
+- Trips & Plans
+- Matched Opportunities
+- Family / Trusted Circle
+- Consent & Sharing
+- Notifications
+- Privacy & Account
+
+## Information rules
+- Do not display another person's privilege without permission.
+- Every benefit page displays source, owner/issuer, eligibility, transferability, restrictions, expiry and checked date.
+- Separate verified benefits from user-reported or unknown claims.
+- Never use “available to family” unless issuer rules confirm that exact eligibility.
+- Show partner/affiliate disclosures adjacent to relevant offers.
+- No fabricated inventory, availability, savings, partner logos or reviews.
