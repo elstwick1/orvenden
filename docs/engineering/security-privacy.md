@@ -1,41 +1,36 @@
-# Security, Privacy & Data Governance
-**Status:** baseline requirements; legal review and implementation testing remain required.
+# Privilege First — Security, Privacy & Consent
+**Status:** requirements baseline; legal review and implementation tests required.
 
-## Security principles
-Least privilege; defense in depth; secure defaults; data minimization; tenant isolation; explicit consent; auditable changes; recoverability.
+## Sensitive domain
+Privilege records can reveal memberships, financial relationships, travel patterns, employer affiliations and personal relationships. Treat the ledger as confidential personal data even when an individual benefit seems low risk.
 
-## Identity and access
-- Require MFA for privileged accounts where available.
-- Separate founder, operator, customer-owner and read-only roles.
-- Enforce authorization on the server for every protected action.
-- Do not rely on hidden UI controls as access control.
-- Revoke access promptly after project completion.
-- Use customer-owned provider accounts where practical.
+## Consent and control
+- Each privilege has an identifiable owner.
+- Owner explicitly authorizes any permitted sharing.
+- Sharing scope names the beneficiary and exact benefit/purpose where feasible.
+- Consent has timestamp, scope, expiry and revocation.
+- Revocation removes future access and triggers deletion/retention handling.
+- A family relationship, contact list or household membership does not grant access automatically.
 
-## Secrets
-- Store secrets in managed secret storage/environment bindings.
-- Never commit tokens, passwords, private keys, session cookies or customer exports.
-- Never expose server secrets to browser bundles.
-- Rotate after suspected exposure; document revocation and recovery.
-- Use separate credentials per environment and customer.
+## Data minimization
+For MVP, store benefit metadata, issuer/source, terms URL, eligibility, expiry and verification evidence. Do not collect provider passwords, card PINs, CVVs, full card numbers, loyalty logins, passport scans or identity documents unless a separately reviewed legal necessity exists. Prefer official links and user-side redemption.
 
-## Data handling
-Classify data as public, internal, confidential, or sensitive. Collect only what is needed. Avoid storing customer business payloads unless essential. Define retention and deletion for leads, logs, backups and project artifacts.
+## Access controls
+- Server-side authorization on every read/write.
+- Owner, invited beneficiary, concierge and administrator roles separated.
+- Tenant/household isolation tested.
+- Concierge access is purpose-limited and logged.
+- MFA for privileged accounts where available.
+- No shared staff accounts.
 
-## Application controls
-Input validation; output encoding; CSRF protection where relevant; secure cookies; CSP; rate limits; upload restrictions; SSRF protection; dependency review; audit logging; backups and restore drills.
+## Security controls
+Encryption in transit and at rest; secret manager for integration credentials; secure cookies; CSRF protection; rate limits; input validation; output encoding; audit logging; backups; restore tests; dependency scanning; incident response.
 
-## AI data controls
-Do not send customer personal/confidential data to model providers without an authorized purpose, appropriate customer permission, and review of provider terms. Redact where possible. Keep model output untrusted and validate before action.
+## AI controls
+Do not send privilege data or relationship information to AI providers without a defined purpose, appropriate permission and provider-term review. Redact where possible. AI may summarize source terms but must not independently certify eligibility. Human/source verification remains required.
 
-## Incident response
-1. Detect and classify.
-2. Contain access or affected integration.
-3. Preserve relevant evidence without expanding exposure.
-4. Notify owner and affected parties as required.
-5. Rotate credentials and remediate.
-6. Restore safely and validate.
-7. Document timeline, impact and corrective action.
+## Partner and referral data
+Share no identifiable privilege inventory with partners by default. Use user-directed handoff or minimal referral data with explicit consent. No sale, rental or exchange of individual privilege data.
 
 ## Launch gate
-Security review, privacy notice, terms, data processing terms where applicable, backup/restore test, role test, dependency scan, and incident contact path must be completed before production use.
+Complete privacy impact review, notice/terms, data retention/deletion policy, role tests, consent/revocation tests, security review, incident contact and applicable local legal review before production.
