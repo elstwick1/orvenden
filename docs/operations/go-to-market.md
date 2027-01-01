@@ -1,37 +1,45 @@
-# Privilege First — Go-to-Market Plan
+# ORVENDEN — Go-to-Market and Distribution Strategy
 
-## Positioning
-**More value from the access you already have.** Privilege First helps people discover, verify and use benefits they legitimately hold—starting with trusted households and travel.
+## 1. Positioning
+**Every human. Different starting points. More opportunities.**
 
-## Initial audience hypotheses
-- Families planning trips together.
-- Travelers with scattered hotel, airline, card and loyalty benefits.
-- Professionals with employer or membership benefits.
-- Community and membership groups.
-Validate each audience; do not assume demand.
+ORVENDEN helps people discover, understand, access and grow meaningful privileges and opportunities. Everyone may enter; paid services are prioritized for customers with clear needs, ability and willingness to pay.
 
-## Initial offer
-**Travel Privilege Review:** a bounded concierge service that inventories a user's voluntarily disclosed travel benefits, checks public/issuer terms, identifies eligible opportunities for a specific trip and provides an evidence-backed comparison and official redemption links.
+## 2. Segment-specific acquisition
+- **Premium-ready and high-intent customers:** lead with concierge, time savings, evidence-backed privilege review and personalized outcomes.
+- **Value-seeking customers:** lead with affordable guides, useful comparisons and practical planning tools.
+- **Emerging users:** lead with accessible education, public opportunities and low-cost self-service products.
+- **Open-access users:** lead with helpful content and discovery tools; do not force a sales conversation.
+- **B2B partners:** lead with qualified demand, transparent campaigns and operational solutions.
 
-Clearly state what cannot be verified and what is not transferable. Do not request passwords or payment-card secrets.
+## 3. Initial paid offer
+**Travel Privilege Review:** a bounded service that inventories voluntarily disclosed travel benefits, checks public/issuer terms, identifies eligible opportunities for a specific trip and provides evidence-backed comparisons and official redemption links. Publish a clear fee, scope, timeline, exclusions and refund terms before purchase.
 
-## Channels
-- Founder-led referrals and trusted-circle pilots.
-- Travel and family communities, respecting group rules.
-- Educational short-form content explaining real benefit terms.
-- Partnerships with travel advisors, hotels and authorized providers.
-- Search-led guides to benefit eligibility and travel planning.
+## 4. Distribution engines
+- **Short-form social:** TikTok, Instagram Reels and YouTube Shorts for discovery and explainers.
+- **Editorial and search:** SEO articles, guides and evergreen explainers for high-intent questions.
+- **Communities:** Facebook groups, Reddit and relevant travel/family/professional communities, respecting each community's rules.
+- **Conversation-led channels:** Threads and X for insights, discussion and trust.
+- **Digital commerce:** suitable storefronts and channels such as Lynk.id; use marketplaces only where product and policy fit.
+- **Owned audience:** email/newsletter and member communications with consent.
+- **Partnerships:** travel advisors, hospitality providers, employers, associations and authorized providers.
 
-## Content pillars
-1. Underused privileges: explain a benefit and its restrictions.
-2. Eligibility clarity: owner-only vs named beneficiary vs transferable.
-3. Travel planning: compare like-for-like total cost.
-4. Family First: coordinate planning without assuming transfer rights.
-5. Partner opportunities: clearly labelled offers and disclosures.
-6. Trust and transparency: explain source verification and data protection.
+## 5. Funnel
+Segment-relevant content → ORVENDEN discovery page → free information or product/service detail → purchase or consented request → fulfillment → evidence-backed outcome → feedback and repeat relationship.
 
-## Funnel
-Content/referral → learn how it works → request travel privilege review → consent and inventory → verification → opportunity match → user review → official booking/redemption → feedback/referral.
+Not every visitor should be pushed toward premium. Use needs and intent to route users to the appropriate level.
 
-## Trust requirements
-No invented savings, fake inventory, unverified upgrades, undisclosed affiliate links, fake partner logos, or claims of guaranteed access. Show dates and source links for benefit rules.
+## 6. Content pillars
+1. Discovering overlooked benefits and opportunities.
+2. Understanding eligibility, terms and restrictions.
+3. Travel planning and like-for-like value comparisons.
+4. Employment, membership and community benefit literacy using verified public information.
+5. Affordable access pathways and practical guides.
+6. Premium privilege optimization and concierge case studies only with truthful evidence and permission.
+7. Trust, privacy, disclosure and responsible access.
+
+## 7. Measurement
+Measure qualified leads, paid conversion, revenue by product/channel, contribution margin, fulfillment time, repeat purchase, retention, organic reach, email consent and verified user outcomes. Track free reach and access outcomes separately from paid revenue.
+
+## 8. Trust requirements
+No invented savings, fake inventory, unverified upgrades, undisclosed affiliate links, fake partner logos or guaranteed access. Show dates and source links for benefit rules. Do not publish identifiable customer stories without permission.
