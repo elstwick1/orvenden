@@ -1,34 +1,39 @@
-# Customer Journey & Service Blueprint
+# Privilege First — Customer Journey & Service Blueprint
 
-## Journey overview
-Discover → Understand → Qualify → Diagnose → Propose → Approve → Implement → Validate → Handover → Support → Expand.
+## Journey
+Discover → Join trusted circle (optional) → Inventory → Verify → Plan → Match → Review → Authorize → Activate → Record value → Reuse.
 
-| Stage | Customer action | ORVENDEN action | Evidence/output | Risk |
+| Stage | User action | ORVENDEN action | Evidence/output | Control |
 |---|---|---|---|---|
-| Discover | Sees content/referral | Explains specific outcomes | Landing page/case study | Vague positioning |
-| Understand | Reviews offer | Shows fit and exclusions | Offer page/FAQ | Overpromising |
-| Qualify | Shares problem | Checks urgency, buyer, systems | Intake record | Poor-fit lead |
-| Diagnose | Explains current process | Maps baseline and dependencies | Workflow map | Missing stakeholders |
-| Propose | Reviews options | Defines scope, costs, risks | Proposal/SOW | Scope ambiguity |
-| Approve | Signs and pays | Confirms access and schedule | Approval/payment | Unauthorized access |
-| Implement | Provides test users | Builds in sandbox/staging | Test evidence | Data exposure |
-| Validate | Runs real scenarios | Fixes agreed defects | Acceptance record | Unclear success |
-| Handover | Takes ownership | Delivers runbook and training | Handover pack | Vendor dependency |
-| Support | Reports issue | Triage within agreed plan | Ticket/change log | Unlimited support |
-| Expand | Identifies next workflow | Reviews measured outcomes | Next-scope proposal | Premature upsell |
+| Discover | Learns about Privilege First | Explains value and boundaries | Clear landing page | No guaranteed savings claims |
+| Join | Creates profile/invites family | Records consent and relationship context | Private member space | Relationship does not grant entitlement |
+| Inventory | Adds benefit details | Structures source, issuer and terms | Privilege record | No passwords/card secrets |
+| Verify | Supplies evidence or source | Checks official terms and eligibility | Verification status | Date and source visible |
+| Plan | Adds travel need | Captures dates, destination, party and budget | Trip brief | Data minimization |
+| Match | Reviews suggested options | Matches verified benefits and authorized offers | Match explanation | Eligibility rules enforced |
+| Review | Compares total cost and restrictions | Shows fees, expiry, cancellation and assumptions | Comparison | Disclose commission |
+| Authorize | Confirms permitted use | Checks owner consent and issuer conditions | Authorization record | Explicit, scoped, revocable |
+| Activate | Books/redeems through provider | Guides or hands off to official channel | Confirmation reference | No unauthorized account access |
+| Record value | Confirms outcome | Records actual outcome and feedback | Value history | No inflated savings |
+| Reuse | Plans next experience | Reminds about relevant expiry/new offers | Future opportunity | Opt-in reminders |
+
+## Family First service principle
+A household can coordinate discovery and planning, but each privilege remains controlled by its lawful owner and issuer terms. Inviting a family member does not automatically make a benefit transferable. A benefit can be shared only when issuer rules permit and the owner explicitly authorizes it.
+
+## Trust moments
+- Explain what data is needed before collection.
+- Show source and verification status.
+- Explain why a benefit is or is not eligible.
+- Disclose any commission or paid placement before the user acts.
+- Confirm owner authorization before sharing.
+- Provide a clear revoke, correct, export and delete path.
+- If evidence is unclear, say “not verified” and do not promise access.
 
 ## Service blueprint
-**Frontstage:** website, intake form, discovery call, proposal, progress updates, demo, handover.  
-**Backstage:** qualification, API feasibility, security review, architecture, implementation, tests, documentation, support.  
-**Systems:** CRM/pipeline tracker, documentation repository, issue tracker, customer-owned API accounts, monitoring tools.  
-**Controls:** written approval, least privilege, change control, backup/rollback, acceptance, data deletion/retention.
-
-## Critical moments
-- First response: clear scope and realistic expectations.
-- Discovery: demonstrate understanding before proposing technology.
-- Access request: explain why each permission is required.
-- Failure: communicate impact, workaround, owner and next update.
-- Handover: customer can operate or exit without hidden dependency.
+Frontstage: website, profile, privilege ledger, trip planner, match results, concierge communication, official provider handoff.  
+Backstage: source research, eligibility rules, freshness checks, partner inventory, support and audit.  
+Systems: secure member store, consent ledger, privilege catalogue, opportunity catalogue, matching service, booking/referral tracking.  
+Controls: issuer terms, privacy, role authorization, consent, source provenance, expiry, revocation, fee disclosure.
 
 ## Journey KPIs
-Time to first response; qualification rate; proposal acceptance; time to first value; acceptance rate; support burden; repeat purchase/referral.
+Time to first verified privilege; verified-record rate; eligible-match rate; match-to-activation rate; actual user value; incorrect eligibility rate; trust complaint rate; repeat planning rate.
