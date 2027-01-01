@@ -1,28 +1,34 @@
-# Metrics & Operating Review
+# Privilege First — Metrics & Operating Review
 
 ## North-star measure
-**Accepted customer outcomes delivered with sustainable contribution margin.**
+**Verified privileges successfully activated into useful customer outcomes, with positive trust and sustainable contribution margin.**
 
-## KPI definitions
+Do not optimize for number of stored privileges or clicks alone.
+
+## Core KPIs
 | KPI | Definition | Cadence |
 |---|---|---|
-| Qualified leads | Leads with problem, buyer, urgency and feasible access | Weekly |
-| Discovery conversion | Paid discoveries / qualified leads | Monthly |
-| Proposal win rate | Accepted proposals / proposals sent | Monthly |
-| Time to first value | Days from kickoff to first accepted outcome | Per project |
-| Delivery variance | Actual effort vs scoped effort | Per project |
-| Acceptance rate | Deliveries accepted without material rework | Monthly |
-| Defect escape rate | Defects found after acceptance / total defects | Monthly |
-| Support load | Unplanned support hours per customer | Monthly |
-| Gross margin | (Revenue − direct costs) / revenue | Monthly |
-| Reuse ratio | Reused delivery components / total components | Quarterly |
-| Product activation | New product users completing core action | Per product |
-| Retention | Customers continuing paid use over defined period | Quarterly |
+| Privilege discovery rate | New privilege records per active member | Weekly |
+| Verification coverage | Records with current source evidence / total active records | Weekly |
+| Issuer-confirmed share | Records confirmed by issuer/provider / active records | Monthly |
+| Eligibility accuracy | Correct eligibility decisions / audited decisions | Weekly |
+| Eligible match rate | Opportunities meeting all eligibility rules / matches shown | Weekly |
+| Match-to-activation | Activated matches / matches accepted by user | Monthly |
+| Realized user value | Evidence-backed price difference or benefit used, net of fees | Per activation |
+| Time to first value | Time from onboarding to first useful verified match | Monthly |
+| Trusted-circle activation | Invited members completing consented setup | Monthly |
+| Revocation completion | Sharing permissions revoked successfully within target | Monthly |
+| Trust complaint rate | Eligibility, privacy or disclosure complaints / active users | Monthly |
+| Repeat planning | Users returning for another plan in defined period | Quarterly |
+| Contribution margin | Revenue less direct research, support, payment and provider costs | Monthly |
 
-## Operating cadence
-- Weekly: pipeline, delivery blockers, customer issues, cash commitments.
-- Monthly: revenue, costs, margins, support load, channel performance.
-- Quarterly: portfolio focus, productization decisions, risk review.
+## Guardrail metrics
+Incorrect eligibility rate, expired-source recommendation rate, unauthorized-sharing incidents, undisclosed commission incidents, privacy incidents, cancellation/refund rate.
 
-## Rules
-Define each metric before collecting it. Do not report vanity metrics as business outcomes. Record sample size and time window. Distinguish actuals from targets and forecasts.
+## Cadence
+Weekly: verification queue, upcoming expiries, support, eligibility errors.  
+Monthly: activation, realized value, revenue, contribution and partner performance.  
+Quarterly: trust audit, vertical expansion decision and risk review.
+
+## Measurement rules
+Distinguish estimated value from realized value. Record source, comparison basis, date, fees and assumptions. Never label a public price difference as savings unless conditions are comparable.
