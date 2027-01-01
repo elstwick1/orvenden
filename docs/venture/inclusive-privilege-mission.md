@@ -1,11 +1,11 @@
 # Inclusive Privilege Mission — ORVENDEN
-**Status:** proposed strategic canon for founder confirmation.
+**Status:** LOCKED — founder-confirmed strategic principle.
 
 ## Mission
 Make meaningful opportunities and privileges more discoverable, accessible and achievable for every human.
 
 ## Belief
-Every human starts from a different place. Family circumstances, employment, education, income, location, health of local opportunity networks and personal history shape what a person can access. None of these starting points determines a person's worth or whether they belong in ORVENDEN.
+Every human starts from a different place. Family circumstances, employment, education, income, location, local opportunity networks and personal history shape what a person can access. None of these starting points determines a person's worth or whether they belong in ORVENDEN.
 
 ## Universal entry
 Every person may enter the ecosystem, discover information, learn how opportunities work and explore legitimate pathways. No one must already hold a premium card, membership, high income or exclusive connection to be welcome.
