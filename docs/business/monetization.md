@@ -1,31 +1,67 @@
-# Privilege First — Monetization Strategy
-**Status:** hypotheses; no revenue or partner agreements claimed.
+# ORVENDEN — Inclusive Monetization Strategy
+**Status:** revenue hypotheses; no revenue, customers or partner agreements claimed.
 
-## Principle
-Monetize useful work around discovery, verification, planning and authorized activation—not ownership or resale of a person's privilege. Trust and eligibility accuracy outrank short-term commission.
+## 1. Commercial principle
+ORVENDEN welcomes every human but is a commercial venture. It prioritizes customers with genuine needs, ability to pay, willingness to pay and commitment to purchase. Sustainable paid relationships fund product quality, operations, distribution and future opportunity creation.
 
-## Revenue paths (in order of validation)
-1. **Concierge planning fee:** optional fixed fee for researching and organizing a trip around a user's verified benefits. Quote before work; disclose what is and is not guaranteed.
-2. **Authorized booking/referral commission:** commission from hotels, travel providers or platforms when a booking is completed through approved links or partner arrangements. Disclose commercial relationships.
-3. **Partner-funded campaigns:** paid placements or offers, clearly labelled and separated from organic relevance/ranking.
-4. **Premium household membership:** benefit tracking, expiry reminders, shared household planning and opportunity matching. Only introduce after repeat engagement and willingness to pay are demonstrated.
-5. **B2B partner services:** campaign distribution, qualified referral workflows or partner tools. Use only consented and minimized data; never sell individual privilege inventories.
-6. **Digital planning products:** travel benefit guides, checklists and planning templates with accurate, dated terms.
+Universal entry does not mean every service is free. Public information and basic discovery can be free; research, personalized assistance, fulfillment and premium service can be paid when scope and value are clear.
 
-## MVP monetization experiment
-Start with a no-cost or low-cost concierge pilot to validate user value, then test a clearly disclosed fixed planning fee. If a provider referral is used, disclose whether ORVENDEN may earn commission. Do not make the user pay merely to view their own benefit records.
+## 2. Customer segments and commercial priority
+| Segment | Need and behavior | Commercial treatment |
+|---|---|---|
+| Premium-ready | Can pay for complex, high-touch outcomes and values time/convenience | Primary high-value focus |
+| High-intent | Has a defined problem and is ready to buy a useful solution | Primary conversion focus |
+| Value-seeking | Will pay when benefits and price are compelling | Important paid segment |
+| Emerging | Interested but has limited current budget or access | Affordable products and self-service pathways |
+| Open-access | Uses public information and free discovery | Reach, education and potential future conversion |
+| Sponsored beneficiaries | Receives a funded opportunity under explicit criteria | Impact channel, not assumed revenue |
 
-## Pricing rules
-- Quote a fixed fee for a defined deliverable and time window.
-- Separate planning fees from provider charges.
-- Show total trip cost, taxes, mandatory fees and cancellation conditions where available.
-- Never promise savings before comparing like-for-like prices.
-- Refund/cancellation terms must be stated before payment.
-- No subscription until repeated use and ongoing value are demonstrated.
+Do not infer willingness to pay from privilege level, income stereotypes or job status. Validate with actual purchase behavior.
 
-## Unit economics
-Contribution per activation = collected service/referral revenue − payment costs − variable research/support time − provider/platform costs.  
-Track: cost per verified benefit, match-to-activation rate, booking conversion, realized user value, support time, refund rate and repeat usage.
+## 3. Product ladder and revenue paths
+1. **Discover — free entry:** public guides, articles, basic discovery and educational tools. Revenue may arise indirectly through clearly disclosed sponsorship or qualified acquisition.
+2. **Essentials — accessible paid products:** guides, templates, checklists, calculators or mini-tools sold once or in bundles.
+3. **Assist — paid service:** fixed-scope research, travel planning, privilege review and concierge assistance. Quote price and deliverables before work.
+4. **Privilege — optional membership:** ongoing organization, reminders, matching and household features. Launch only after repeat use and willingness to pay are proven.
+5. **Signature — premium service:** complex, high-touch assistance with defined scope, capacity and premium pricing.
+6. **Business — B2B:** partner campaigns, qualified referrals, operational services, dashboards, licensing or SaaS after validation.
 
-## Trust guardrails
-No undisclosed affiliate links, fake discounts, pay-to-win ranking, hidden fees, sale of privilege data, or incentives to violate issuer terms.
+Additional revenue:
+- authorized booking/referral commissions;
+- partner-funded campaigns and sponsored placements with clear labels;
+- business contracts and licensing.
+
+## 4. Pricing and fairness rules
+- Make the free/paid boundary visible before signup or purchase.
+- State deliverables, price, timing, exclusions, refund/cancellation terms and provider charges before payment.
+- Do not charge merely to reveal a user's own benefit records; charge for optional research, organization, planning or fulfillment that adds value.
+- Offer lower-cost self-service alternatives where feasible.
+- Do not promise that paid status overrides issuer eligibility or guarantees premium access.
+- Do not use deceptive urgency, hidden fees or pay-to-win organic rankings.
+- Never make a free user appear less worthy or less deserving.
+
+## 5. MVP revenue experiments
+Start with one narrow, clearly scoped Travel Privilege Review or trip-planning offer. Test:
+- willingness to pay at a disclosed fixed price;
+- actual time and variable cost to fulfill;
+- customer-perceived and evidence-backed value;
+- refund, support and repeat-purchase behavior;
+- authorized referral economics where applicable.
+
+Do not build subscription billing or a broad marketplace before recurring need and supply are validated.
+
+## 6. Unit economics
+Track by product and channel:
+- gross billings and recognized revenue;
+- refunds, discounts, taxes and payment fees;
+- direct fulfillment and variable support cost;
+- contribution margin and contribution per order;
+- customer acquisition cost where measurable;
+- conversion, repeat purchase, retention and churn;
+- partner commission earned and payable;
+- actual customer value delivered.
+
+Revenue is not the same as cash collected, gross booking value, customer savings or impact value. Accounting treatment depends on whether ORVENDEN acts as principal or agent and requires appropriate professional review.
+
+## 7. Trust guardrails
+No undisclosed affiliate links, fake discounts, invented savings, guaranteed upgrades, sale of personal privilege data, unauthorized access or incentives to violate issuer terms.
