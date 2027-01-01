@@ -1,42 +1,38 @@
-# Venture Launch Checklist
+# Privilege First — Launch Checklist
 
-## Brand and corporate
-- [ ] Confirm final wordmark and symbol files.
-- [ ] Verify domains with registrar and register only after owner approval.
-- [ ] Confirm trademark search and filing strategy with qualified counsel.
-- [ ] Decide legal entity, tax and invoicing setup.
-- [ ] Confirm business contact channel and ownership.
+## Strategy and offer
+- [ ] First travel use case selected from customer evidence.
+- [ ] Concierge offer scope, exclusions, fee and refund terms written.
+- [ ] Family First explained as consent-based, not automatic eligibility.
+- [ ] Verification statuses and source freshness rules documented.
 
-## Website and content
-- [ ] Publish capability pages with accurate scope.
-- [ ] Publish privacy notice and terms reviewed for actual data flows.
-- [ ] Add inquiry form with spam controls and consent language.
-- [ ] Test mobile, accessibility, performance and broken links.
-- [ ] No fabricated client names, testimonials, logos or metrics.
+## Privilege integrity
+- [ ] Every recommended benefit has source and issuer.
+- [ ] Eligibility and beneficiary rules checked.
+- [ ] Transferability classified; unknown is not treated as eligible.
+- [ ] Expiry, territory, restrictions and last-checked date visible.
+- [ ] No passwords, card PIN/CVV or loyalty credentials collected.
+- [ ] Official redemption/booking channel available.
 
-## Sales operations
-- [ ] Finalize discovery brief and SOW.
-- [ ] Define payment and refund terms.
-- [ ] Define qualification and rejection criteria.
-- [ ] Define support hours, severity and response targets.
-- [ ] Set up a simple pipeline and finance ledger.
+## Partner and commercial
+- [ ] Partner/affiliate terms reviewed and approved.
+- [ ] Commission and paid placement disclosed beside offer.
+- [ ] Total price, mandatory fees and cancellation terms shown where available.
+- [ ] No fake inventory, savings, partner logos or testimonials.
 
-## Delivery operations
-- [ ] Create project checklist and risk review.
-- [ ] Confirm customer authorization and least-privilege access.
-- [ ] Use synthetic/staging data before production.
-- [ ] Test rollback, backup and restore where applicable.
-- [ ] Record test evidence and customer acceptance.
-- [ ] Deliver runbook and revoke unnecessary access.
+## Privacy and security
+- [ ] Consent scope and revocation flow tested.
+- [ ] Household/beneficiary authorization tested server-side.
+- [ ] Data minimization, export, correction and deletion implemented.
+- [ ] Privacy notice and terms reflect actual data flows.
+- [ ] Access logs, backup/restore and incident response tested.
+- [ ] Local legal review completed for applicable Indonesian obligations.
 
-## Security and privacy
-- [ ] MFA on privileged accounts.
-- [ ] Secrets stored outside source control.
-- [ ] Access and role tests completed.
-- [ ] Logging redacts secrets and sensitive payloads.
-- [ ] Retention and deletion policy documented.
-- [ ] Incident response contacts and procedure documented.
-- [ ] Local legal review completed where required.
+## Brand and website
+- [ ] ORVENDEN parent and Privilege First venture identities consistent.
+- [ ] Travel & Hospitality positioned as first vertical, not entire ecosystem.
+- [ ] Claims are accurate and availability caveats clear.
+- [ ] Domain, trademark and brand assets verified separately; no unsupported clearance claim.
 
 ## Go-live gate
-Do not mark launch complete until blockers are resolved, owner approves spend and production access, and all customer-facing claims are supported by evidence.
+No public launch or paid activation until source verification, privacy/security, partner permission, customer terms and owner approval are complete.
