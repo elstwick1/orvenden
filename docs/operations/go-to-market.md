@@ -1,38 +1,37 @@
-# Go-to-Market Plan
+# Privilege First — Go-to-Market Plan
 
-## Positioning message
-ORVENDEN connects the tools businesses already use and builds practical systems around real operational problems.
+## Positioning
+**More value from the access you already have.** Privilege First helps people discover, verify and use benefits they legitimately hold—starting with trusted households and travel.
 
-## Initial acquisition channels
-- Founder-led referrals and direct conversations.
-- LinkedIn and professional communities.
-- Educational short-form demonstrations on TikTok, Instagram, and YouTube.
-- Relevant Indonesian business communities and groups, respecting group rules.
-- Technical articles and practical workflow teardown posts.
-- Partnerships with web agencies and local IT service providers.
+## Initial audience hypotheses
+- Families planning trips together.
+- Travelers with scattered hotel, airline, card and loyalty benefits.
+- Professionals with employer or membership benefits.
+- Community and membership groups.
+Validate each audience; do not assume demand.
+
+## Initial offer
+**Travel Privilege Review:** a bounded concierge service that inventories a user's voluntarily disclosed travel benefits, checks public/issuer terms, identifies eligible opportunities for a specific trip and provides an evidence-backed comparison and official redemption links.
+
+Clearly state what cannot be verified and what is not transferable. Do not request passwords or payment-card secrets.
+
+## Channels
+- Founder-led referrals and trusted-circle pilots.
+- Travel and family communities, respecting group rules.
+- Educational short-form content explaining real benefit terms.
+- Partnerships with travel advisors, hotels and authorized providers.
+- Search-led guides to benefit eligibility and travel planning.
 
 ## Content pillars
-1. Workflow friction: show one real repetitive task and its cost.
-2. Integration education: explain APIs, webhooks, MCP and security in plain language.
-3. Build notes: show the process, tests and limitations.
-4. Productized solutions: explain one bounded outcome.
-5. Proof: publish verified before/after metrics with permission.
+1. Underused privileges: explain a benefit and its restrictions.
+2. Eligibility clarity: owner-only vs named beneficiary vs transferable.
+3. Travel planning: compare like-for-like total cost.
+4. Family First: coordinate planning without assuming transfer rights.
+5. Partner opportunities: clearly labelled offers and disclosures.
+6. Trust and transparency: explain source verification and data protection.
 
 ## Funnel
-Useful content/referral → capability page → intake → qualification → paid discovery → implementation proposal → paid pilot → handover/support → referral/repeat.
+Content/referral → learn how it works → request travel privilege review → consent and inventory → verification → opportunity match → user review → official booking/redemption → feedback/referral.
 
-## Sales qualification
-Need, urgency, current workaround, buyer, budget, tools/API access, data sensitivity, success metric, timeline.
-
-## Offer page must state
-Ideal customer; problem; deliverables; exclusions; required access; customer responsibilities; estimated timeline only when scoped; pricing basis; support; CTA.
-
-## Launch experiments
-- Publish one focused landing page.
-- Post 3 workflow examples.
-- Contact a small, relevant set of prospects with a personalized problem hypothesis.
-- Offer paid discovery rather than free custom consulting.
-- Track response and objections; do not spam or misrepresent relationships.
-
-## Trust
-No invented clients, testimonials, certifications, logos, case studies or performance statistics. Ask permission before naming a customer.
+## Trust requirements
+No invented savings, fake inventory, unverified upgrades, undisclosed affiliate links, fake partner logos, or claims of guaranteed access. Show dates and source links for benefit rules.
