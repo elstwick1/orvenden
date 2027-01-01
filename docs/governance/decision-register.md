@@ -1,26 +1,28 @@
-# Decision Register
+# Decision Register — ORVENDEN / Privilege First
 
-| ID | Decision | Status | Rationale / notes |
+| ID | Decision | Status | Rationale |
 |---|---|---|---|
-| D-001 | Parent brand is ORVENDEN | LOCKED | Founder selected the name and requested brand lock. |
-| D-002 | Brand signature is “Systems, made coherent.” | LOCKED | Established in Brandbook 1.0. |
-| D-003 | Company category: independent technology & integration company | LOCKED | Broad enough for integrations, systems, products and future ventures. |
-| D-004 | Four pillars: Integrations, Systems, Products, Labs | PROPOSED BASELINE | Business-line architecture; may evolve with evidence. |
-| D-005 | Start with integration/workflow problems for SMBs | PROPOSED / VALIDATING | Narrow initial wedge; validate with interviews and paid pilots. |
-| D-006 | Rp0-first and no unapproved spend | LOCKED OPERATING CONSTRAINT | No paid commitments without explicit approval. |
-| D-007 | API-first, provider-neutral, BYOK where appropriate | LOCKED PRINCIPLE | Reduce lock-in and protect customer ownership. |
-| D-008 | Cloudflare-first reference infrastructure | PROPOSED | Select based on workload and cost; not a blanket mandate. |
-| D-009 | Build reusable IP after repeated delivery | LOCKED STRATEGIC PRINCIPLE | Avoid speculative platform build. |
+| D-001 | Parent brand is ORVENDEN | LOCKED | Founder-selected parent identity. |
+| D-002 | Venture direction is Privilege First | LOCKED | Core business is privilege intelligence, access, opportunity and experience. |
+| D-003 | Concept descriptor: Privilege Intelligence & Opportunity Ecosystem | LOCKED | Describes the platform model, not a travel-only agency. |
+| D-004 | Core journey: Privilege → Access → Opportunity → Experience → Expansion | LOCKED | Shared strategy and product model. |
+| D-005 | Family First is the initial trust principle | LOCKED | Start with trusted-circle coordination; never assume transferability. |
+| D-006 | Travel & Hospitality is the first vertical | LOCKED | Focused initial use case; not the long-term category ceiling. |
+| D-007 | Privilege must be verified against issuer rules | LOCKED | Relationship does not grant entitlement. |
+| D-008 | No provider passwords/card PIN/CVV/loyalty credentials in MVP | LOCKED | Reduce security and privacy exposure. |
+| D-009 | Revenue hypotheses: concierge, disclosed referral, partner-funded, later membership | PROPOSED / VALIDATING | No partner or revenue is claimed yet. |
+| D-010 | Manual concierge validation before broad platform build | LOCKED | Validate need and operations before engineering. |
+| D-011 | APIs, automation, AI and MCP are enabling infrastructure | LOCKED | Technology is not the core customer promise. |
+| D-012 | Rp0-first; no unapproved spend | LOCKED | Founder operating constraint. |
 
 ## Open decisions
-- Exact first customer segment and workflow.
-- First paid offer and validated price.
-- Legal entity and tax structure.
-- Final domain acquisition and brand asset files.
-- Website implementation stack and deployment approval.
-- Customer workspace/authentication requirements.
-- First production integration and provider terms.
-- Data retention and contractual templates.
+- First narrowly scoped travel benefit use case.
+- Pilot cohort and interview evidence.
+- Authoritative sources/providers and permissible data access.
+- Concierge fee and referral economics.
+- Privacy/legal review and applicable Indonesian obligations.
+- Authentication and data-retention choices after MVP discovery.
+- Domain, trademark and final visual asset execution.
 
 ## Change control
-Record a decision with ID, date, owner, status, rationale, evidence, and superseding decision. Do not silently overwrite locked decisions.
+Every change must include ID, date, owner, status, rationale and evidence. A change to eligibility or data-sharing rules requires product, privacy and legal review.
