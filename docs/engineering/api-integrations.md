@@ -1,47 +1,33 @@
-# API & Integration Strategy
+# Privilege First — API & Partner Integration Strategy
 
-## Supported integration patterns
-1. REST/JSON APIs.
-2. Webhooks with signature verification.
-3. OAuth 2.0 / OAuth 2.1 where supported.
-4. API keys stored as secrets, never in source or browser code.
-5. MCP servers for tool interoperability where host/provider support exists.
-6. Scheduled polling only when webhooks are unavailable and rate limits permit.
+## Integration purpose
+APIs and MCP are enabling infrastructure for discovering authorized offers, checking public/provider terms, tracking referral handoffs and supporting customer workflows. They are not the customer-facing venture definition.
 
-## Connector contract
-Every connector must document:
-- Provider and API version.
-- Base URL and endpoints used.
-- Authentication and exact scopes.
-- Data read and data written.
-- Rate limits, quotas, pricing and terms.
-- Timeout, retries, idempotency and pagination.
-- Error mapping and recovery.
-- Data retention and deletion behavior.
-- Test fixtures and acceptance scenarios.
+## Source priority
+1. Official issuer/provider website and published terms.
+2. Official documented API or partner feed.
+3. Written confirmation from authorized provider representative.
+4. Reputable secondary source, clearly marked secondary.
+5. User-reported information, always marked unverified until checked.
 
-## MCP design
-- Expose narrow, task-oriented tools.
-- Use descriptive names and typed schemas.
-- Separate read and write operations.
-- Require confirmation for consequential writes.
-- Validate all arguments server-side.
-- Return concise structured results and actionable errors.
-- Apply per-user authorization and tenant isolation.
-- Never treat tool output as trusted instructions.
+## Provider connector contract
+Document provider, API/version, endpoints, authentication/scopes, permitted purpose, data read/write, terms, rate limits, fees, freshness, error handling, audit, retention and deletion.
 
-## Provider-neutral AI adapter
-Define an internal interface for model provider, model identifier, request options, structured output, token/usage metadata, timeout and error mapping. Provider-specific SDKs remain behind adapters. No provider is a required system dependency.
+## Offer/privilege ingestion
+- Ingest only public, licensed, partner-authorized or user-submitted data.
+- Record source URL, source type, observed timestamp, effective dates and territory.
+- Preserve restrictions and exclusions.
+- Do not scrape logged-in portals or bypass bot/access controls.
+- Never infer personal eligibility from generic public offer text.
 
-## Security checklist
-- Verify webhook signatures and replay windows.
-- Validate OAuth state and PKCE where applicable.
-- Rotate/revoke credentials.
-- Enforce least privilege.
-- Redact secrets and personal data from logs.
-- Rate limit public endpoints.
-- Protect against SSRF, injection, replay and confused-deputy behavior.
-- Test failure and permission-denied paths.
+## Eligibility engine
+Rules must be explicit and testable: account holder, named beneficiary, household member, cardholder, employee, membership tier, residency, age or other issuer-defined criteria. Unknown criteria produce an “eligibility not verified” outcome, not a positive match.
 
-## Integration acceptance
-A connector is not production-ready until happy path, invalid input, unauthorized access, timeout, provider error, rate limit, duplicate event, retry, and recovery scenarios are tested.
+## MCP and AI
+Use MCP for narrow internal research/operations tools only when authorized. Keep read and write tools separate. Require human approval for consequential actions. AI can extract candidate terms and explain them, but a deterministic rule/evidence layer and source review decide what is presented as verified.
+
+## Security
+OAuth with minimum scopes, secret storage, webhook signature verification, rate limits, redaction, per-user authorization, tenant isolation and provider-term compliance.
+
+## Acceptance
+Test source freshness, invalid/expired offers, wrong beneficiary, non-transferable benefit, missing terms, rate limit, provider outage, duplicate events, revoked consent and user cancellation.
