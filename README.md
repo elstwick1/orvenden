@@ -1,26 +1,39 @@
 # ORVENDEN
 **Privilege First.**  
-Privilege Intelligence & Opportunity Ecosystem
+**The Inclusive Privilege & Opportunity Ecosystem**
 
-ORVENDEN is building a trusted ecosystem that helps people discover, understand, organize and lawfully activate the benefits and access they already hold or are eligible to use.
+ORVENDEN builds an ecosystem that helps every human discover, understand, access, create and grow meaningful privileges and opportunities—regardless of their starting point.
 
-**Core journey:** Privilege → Access → Opportunity → Experience → Expansion.
+**Mission:** Make meaningful opportunities and privileges more discoverable, accessible and achievable for every human.
 
-Family First is the starting trust principle—not a family-only limitation. The ecosystem begins with Travel & Hospitality and can expand to lifestyle, dining, events, wellness, mobility and other verticals as evidence and partnerships mature.
+**Commercial principle:** Welcome everyone, while prioritizing customers with genuine needs, ability to pay, willingness to pay and commitment to purchase. Build sustainable paid relationships so the venture can continue creating value and expanding access.
+
+**Core journey:** Discover → Understand → Unlock → Create → Share → Grow.
 
 ## Start here
 1. [Privilege First venture strategy](docs/venture/venture-strategy.md)
-2. [Business requirements](docs/business/BRD.md)
-3. [Privilege First MVP PRD](docs/product/PRD.md)
-4. [Customer journey](docs/experience/customer-journey.md)
-5. [Brandbook](docs/brand/brandbook.md)
-6. [Information architecture](docs/design/information-architecture.md)
-7. [Technical architecture](docs/engineering/architecture.md)
+2. [Inclusive mission and access principles](docs/venture/inclusive-privilege-mission.md)
+3. [Privilege spectrum](docs/strategy/privilege-spectrum.md)
+4. [Business requirements](docs/business/BRD.md)
+5. [Monetization strategy](docs/business/monetization.md)
+6. [Accounting architecture](docs/business/accounting-architecture.md)
+7. [Privilege First MVP PRD](docs/product/PRD.md)
 8. [Roadmap](docs/operations/roadmap.md)
 9. [Decision register](docs/governance/decision-register.md)
 
-## Business model
-Privilege discovery and verification, opportunity matching, travel planning/concierge, authorized booking referrals, partner offers and—only after repeat value is proven—premium household membership. ORVENDEN does not sell or transfer personal benefits or credentials.
+## Ecosystem architecture
+- **ORVENDEN** — parent company and ecosystem.
+- **Privilege First** — inclusive venture philosophy and market proposition.
+- **Privilege Intelligence** — discovery, verification, eligibility and value understanding.
+- **Access & Opportunity** — matching and legitimate activation pathways.
+- **Travel & Hospitality** — first commercial vertical, not the long-term boundary.
+- Future verticals may include dining, events, wellness, mobility, education, lifestyle and professional access after validation.
+
+## Commercial model
+Potential revenue streams include paid digital products, defined concierge/service fees, disclosed authorized referrals, partner-funded campaigns, optional memberships after repeat value is proven, and B2B services/tools. These are hypotheses until validated. Free discovery is an entry point; complex human fulfillment is not automatically free.
+
+## Universal entry, differentiated service
+Every person may enter the ecosystem regardless of income, access or privilege stage. Products, support and pricing are matched to needs and willingness/ability to pay. Paid customers receive clearly defined additional value. Premium customers are a primary commercial priority, but premium status is not an eligibility requirement for joining ORVENDEN.
 
 ## Status discipline
 - **LOCKED**: approved strategic direction or explicit decision.
@@ -39,6 +52,7 @@ No customer, revenue, partner agreement, booking inventory, legal clearance, dep
 - Show source, checked date, eligibility, restrictions, expiry and verification status.
 - Disclose commissions, paid placement and service fees.
 - Minimize personal data; support consent, revocation, export and deletion.
+- Keep commercial accounting separate from access/impact reporting.
 - Technology (APIs, automation, AI, MCP) is enabling infrastructure, not the venture's core identity.
 
 ## Repository map
