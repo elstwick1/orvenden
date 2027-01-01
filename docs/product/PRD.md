@@ -1,52 +1,61 @@
-# Product Requirements Document — Privilege First MVP
-**Product:** Privilege First by ORVENDEN  
-**Status:** MVP specification; concierge validation precedes software build.
+# Product Requirements Document — ORVENDEN Privilege First MVP
+**Status:** MVP specification; concierge and paid-intent validation precede software build.
 
 ## 1. Product vision
-Help a person or trusted household understand the benefits they legitimately hold, discover relevant opportunities, and activate them through authorized channels.
+Help every person discover useful information and legitimate opportunities, understand privileges they hold or may qualify for, and access suitable services. The product welcomes users at different starting points while offering paid products and services with clearly defined additional value.
 
-## 2. Primary users
-- Individual member: records and manages personal benefits.
-- Privilege owner: controls whether a benefit may be shared.
+## 2. User groups
+- Open-access visitor: discovers public content and basic tools.
+- Essentials buyer: purchases a guide, template or planning product.
+- Assisted-service customer: pays for defined research, planning or concierge fulfillment.
+- Privilege owner: records and controls their own benefits.
 - Invited beneficiary: sees only benefits they are permitted to use.
 - ORVENDEN researcher/concierge: verifies sources and prepares matches.
-- Partner/provider: supplies authorized offer details and redemption path.
+- Partner/provider: supplies authorized offer details and redemption paths.
 
-## 3. MVP workflow
-1. User creates a private profile and selects a need (initially travel).
-2. User adds a privilege manually using minimal metadata; no account login/password is collected.
-3. System captures issuer/source, owner, benefit type, terms URL/evidence, expiry, eligibility, transferability, permitted users and last-checked date.
-4. Researcher verifies against official issuer/provider source where possible.
-5. User enters a trip/experience need: dates, destination, party size, budget and preferences.
-6. Matching engine identifies eligible benefits and relevant public/partner opportunities.
-7. Result explains why it matches, what evidence supports it, restrictions, total cost and next action.
-8. User activates via official booking/redemption channel; outcome is recorded with consent.
+## 3. Product layers
+- Discover: public content and basic discovery.
+- Essentials: one-time paid digital products.
+- Assist: paid, scoped human services.
+- Privilege: potential ongoing ledger and matching membership after repeat value is proven.
+- Signature and Business: later premium/B2B offerings, outside MVP.
 
-## 4. Functional requirements
+## 4. MVP workflow
+1. Visitor discovers a travel need or opportunity.
+2. User can read public information without first owning a premium benefit.
+3. User may purchase a clearly scoped digital product or request a paid service.
+4. For privilege review, user voluntarily provides minimal metadata; no account login/password is collected.
+5. System records issuer/source, owner, benefit type, terms evidence, expiry, eligibility, transferability, permitted users and last-checked date.
+6. Researcher verifies against official issuer/provider sources where possible.
+7. User enters a trip or service need.
+8. Matching identifies only eligible benefits and relevant public/partner opportunities.
+9. Result explains evidence, restrictions, total cost and next action.
+10. User activates through official booking/redemption channels.
+
+## 5. Functional requirements
 PF-01: Create, edit, archive and delete a privilege record.  
 PF-02: Record source, issuer, owner, category, evidence URL, terms, validity and checked timestamp.  
-PF-03: Use statuses: USER-REPORTED, NEEDS-VERIFICATION, SOURCE-VERIFIED, ISSUER-CONFIRMED, EXPIRED, REVOKED, DISPUTED.  
-PF-04: Classify transferability: PERSONAL-ONLY, HOUSEHOLD-ELIGIBLE, NAMED-BENEFICIARY, TRANSFERABLE-WITH-PERMISSION, PUBLIC-ELIGIBILITY, UNKNOWN.  
-PF-05: Invite a trusted person only with owner authorization; record scope and expiry; allow revocation.  
-PF-06: Never infer access from relationship or membership in a family group.  
-PF-07: Capture a trip or service need and match only benefits whose eligibility is sufficiently evidenced.  
-PF-08: Show match explanation, evidence, limitations, expiry, total cost and source freshness.  
-PF-09: Provide official redemption/booking handoff; no unauthorized account automation.  
+PF-03: Use statuses USER-REPORTED, NEEDS-VERIFICATION, SOURCE-VERIFIED, ISSUER-CONFIRMED, EXPIRED, REVOKED and DISPUTED.  
+PF-04: Classify transferability and eligibility explicitly; unknown must remain unknown.  
+PF-05: Sharing requires owner authorization, issuer eligibility, scope and expiry; allow revocation.  
+PF-06: Never infer access from relationship or family membership.  
+PF-07: Match only benefits with sufficient eligibility evidence.  
+PF-08: Show match explanation, evidence, limitations, expiry, total cost and freshness.  
+PF-09: Provide official redemption/booking handoff.  
 PF-10: Disclose commissions, paid placement and service fees.  
 PF-11: Allow user export, correction and deletion.  
-PF-12: Record consent and material changes in an audit log.
+PF-12: Record consent and material changes.  
+PF-13: Separate free information from paid deliverables and show price before purchase.  
+PF-14: Do not make premium status a prerequisite for basic discovery.
 
-## 5. MVP scope
-Manual/concierge-assisted privilege ledger and travel opportunity matching. Start with a small invited pilot. A responsive web interface may follow only after concierge workflow validation.
+## 6. MVP scope
+Manual/concierge-assisted travel privilege review, one useful free discovery pathway and one testable paid offer. A responsive web interface may follow after workflow and paid-intent validation.
 
-## 6. Non-functional requirements
-Mobile-first; privacy by design; least privilege; encryption in transit and at rest; server-side authorization; audit trail; data export; deletion; clear error states; accessible UI; no secrets in logs or source control.
+## 7. Non-functional requirements
+Mobile-first; privacy by design; least privilege; encryption in transit and at rest; server-side authorization; audit trail; export/deletion; accessible UI; no secrets in logs or source control.
 
-## 7. Explicit exclusions
-No password vault; no card credentials; no loyalty account scraping; no points pooling; no transfer/resale of non-transferable benefits; no booking guarantee; no live inventory promise unless connected to an authorized current source; no automated purchase without explicit confirmation.
+## 8. Explicit exclusions
+No password vault, card credentials, loyalty scraping, unauthorized points pooling, non-transferable benefit resale, booking guarantee, unverified live inventory, automated purchase without confirmation, or unfunded subsidy promise.
 
-## 8. Acceptance criteria
-A pilot user can create a benefit record, see its verification/eligibility state, request a trip match, receive an evidence-backed explanation, and follow an authorized redemption path. A benefit with unknown or prohibited transferability must not be recommended for another person.
-
-## 9. Product metrics
-Verified records per active user; percentage with current evidence; eligible match rate; match-to-activation conversion; realized user value; incorrect eligibility rate; trust complaints; deletion completion; support minutes per activation.
+## 9. Acceptance criteria
+A user can discover a relevant pathway, understand any price and restrictions, and choose an appropriate free or paid route. A pilot user can record a benefit, see verification/eligibility state, request a trip match and follow an authorized redemption path. Unknown or prohibited transferability must never be recommended for another person.
