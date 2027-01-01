@@ -1,41 +1,45 @@
-# Market Validation Plan
-**Status:** VALIDATING — no primary customer evidence recorded yet.
+# Privilege First — Market Validation Plan
+**Status:** VALIDATING. No customer demand, partner supply or revenue is claimed yet.
 
-## Hypotheses to test
-H1: SMB operators lose meaningful time to repetitive cross-app work.  
-H2: Owners will pay for a bounded integration when the outcome and support boundary are clear.  
-H3: At least some solutions recur across multiple businesses.  
-H4: Buyers value reliability, documentation, and handover enough to prefer a managed implementation over DIY automation.
+## Hypotheses
+H1: Households and travelers hold scattered benefits and do not know which are current or usable.  
+H2: Eligibility and transferability rules are difficult to understand.  
+H3: People value an evidence-backed review that turns existing benefits into a practical trip/experience plan.  
+H4: Some users will pay a transparent concierge fee or use a disclosed provider referral.  
+H5: Partners value qualified, eligible demand without receiving users' private privilege inventories.
 
-## Initial interview segments
-- Service businesses: booking, attendance, customer follow-up, reporting.
-- Ecommerce/social sellers: order intake, stock updates, customer messaging.
-- Small agencies: lead intake, task handoff, reporting and approvals.
-- Professional operators: forms, documents, scheduling, reminders.
+## Interview segments
+- Families coordinating travel.
+- Travelers with hotel, airline, card and loyalty memberships.
+- Professionals with employer travel or lifestyle benefits.
+- Membership/community operators.
+- Travel/hospitality providers and authorized affiliate/partnership managers.
 
-## Interview script
-1. Walk me through the last time this task happened.
-2. Which apps, people, and files are involved?
-3. How often does it happen and how long does it take?
-4. What errors or delays occur?
-5. What have you tried already?
-6. What does the problem cost in time, lost sales, or rework?
-7. Who approves a solution and from which budget?
-8. What would make a solution unsafe or unacceptable?
-9. Would you pay for a small pilot? What outcome would justify it?
+## Interview prompts
+1. What benefits or memberships do you currently have?
+2. Tell me about the last benefit you tried to use.
+3. How did you know you were eligible?
+4. Have you ever discovered a benefit too late or let it expire?
+5. Have you tried to use a benefit for a family member or friend? What did the issuer allow?
+6. How do you compare member rates against public rates?
+7. What information would you trust as proof?
+8. What would make you uncomfortable sharing?
+9. Would a specific travel-benefit review be useful? What outcome justifies a fee?
+10. Which provider/issuer terms or restrictions blocked use?
 
-Avoid leading questions such as “Would you use an AI automation?”
+Avoid leading questions and do not ask for credentials or full card/account numbers.
 
-## Evidence log template
-| Date | Segment | Workflow | Frequency | Current cost | Buyer | Budget signal | Evidence link | Outcome |
+## Evidence log
+| Date | Segment | Benefit type | Problem example | Issuer source | Eligibility clarity | Value | Payment signal | Outcome |
 |---|---|---|---|---|---|---|---|---|
 | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD | TBD |
 
 ## Validation gates
-- Gate A: at least 10 interviews with concrete recent examples.
-- Gate B: one problem repeated by 3+ independent prospects.
-- Gate C: buyer, measurable baseline, data access, and success criteria identified.
-- Gate D: paid pilot accepted or explicit evidence of price objection.
-- Gate E: repeatability demonstrated across 2–3 implementations.
+- Gate A: 15–20 interviews with recent concrete examples.
+- Gate B: repeated underused-benefit/eligibility problem across independent users.
+- Gate C: authoritative source confirms exact eligibility and permitted beneficiary.
+- Gate D: concierge pilot produces a useful match and documented user outcome.
+- Gate E: authorized booking/redemption path exists.
+- Gate F: transparent fee or referral economics work.
 
-If gates fail, revise segment/problem/offer before building.
+Stop a category if eligibility cannot be verified, transferability is prohibited/unclear, activation requires credential sharing, or value cannot be demonstrated.
