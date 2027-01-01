@@ -1,45 +1,36 @@
-# ORVENDEN Design System
-**Status:** visual direction approved; production assets not yet implemented.
+# Privilege First Design System
+**Status:** visual direction selected; production assets not yet implemented.
 
-## Brand principles
-Quiet Precision; clear hierarchy; deliberate whitespace; restrained motion; legible technical detail; accessible interaction.
+## Design principles
+Quiet Hospitality Intelligence: premium but welcoming, personal rather than status-driven, editorial clarity, calm confidence, transparent evidence and accessible interactions.
 
-## Color tokens
+## Palette
 | Token | Hex | Usage |
 |---|---|---|
-| obsidian | #101820 | Primary dark |
-| porcelain | #F4F1EA | Primary light |
-| petrol | #36545A | Secondary |
-| brass | #B58A5A | Small accent |
-| mist | #D9E0DD | Neutral surface |
+| ink | #17232B | Primary text/dark |
+| ivory | #F6F2EA | Main background |
+| teal | #315B5A | Primary action |
+| brass | #B39468 | Restrained accent |
+| sage | #DCE5DD | Secondary surface |
 | slate | #68747A | Secondary text |
 | white | #FFFFFF | Elevated surface |
-| danger | #A33D36 | Error only |
-| success | #2F6B50 | Success only |
+| danger | #A33D36 | Error |
+| success | #2F6B50 | Success |
 
 ## Typography
-- Display/headings: Manrope.
-- Body/UI: Inter.
-- Technical labels/code: JetBrains Mono.
-- Use responsive type scale; avoid tiny text and excessive uppercase.
-
-## Layout
-- 12-column desktop grid; 4-column mobile grid.
-- Content max width: 1200px.
-- Spacing base: 4px.
-- Card radius: 12px; buttons: 8px.
-- Use consistent 8/16/24/32/48/64 spacing rhythm.
+Manrope headings; Inter body and interface; optional restrained editorial serif for feature storytelling. Avoid small text and excessive uppercase.
 
 ## Components
-Header, footer, hero, capability card, case-study card, CTA band, form field, select, checkbox, button, breadcrumb, alert, status label, table, code sample, FAQ accordion.
+Navigation, privilege card, verification status, eligibility summary, source/evidence panel, expiry indicator, opportunity card, total-cost comparison, consent/share dialog, revocation control, partner disclosure, trip brief, CTA, form, alert, table and FAQ.
 
-## Interaction
-- Focus indicator always visible.
-- Buttons have default/hover/focus/disabled/loading states.
-- Form errors appear next to fields and in a summary when multiple.
-- Motion respects prefers-reduced-motion.
-- Minimum touch target 44×44 CSS px.
-- Contrast target WCAG 2.2 AA.
+## Privilege card requirements
+Show benefit name, issuer, owner label, category, status, eligibility, expiry and last checked. Never use a green “verified” treatment for user-reported data. Unknown and expired states must be visually distinct.
+
+## Opportunity card requirements
+Show why it matches, beneficiary eligibility, source, total price, fees, terms, availability freshness, expiry and commercial disclosure. No fake scarcity or “VIP” status signals.
+
+## Interaction and accessibility
+Visible focus, keyboard navigation, minimum 44px touch targets, form errors near fields, reduced-motion support, WCAG 2.2 AA contrast target. Consent is explicit and never preselected. Revocation must be easy to find.
 
 ## Imagery
-Use original abstract convergence geometry, real product captures, and genuine work photography. Do not use generic AI robot imagery, stock customer logos, or fabricated product screens as proof.
+Warm hospitality, thoughtful travel, shared experiences, wayfinding and subtle access motifs. Avoid crowns, velvet ropes, gold excess, elitist imagery, fake hotel/airline logos and AI robot imagery.
